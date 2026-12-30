@@ -7,7 +7,7 @@
 - Keep adding every new idea to the list below, and mark used ones with the date.
 
 ## Ready (built, waiting for a day)
-1. FIXES (scheduled for Dec 30, sent for approval, not posted until Ishaan approves): 5 repairs that help most when selling. Files: queue/fixes.mp4, queue/fixes-cover.jpg. Caption keyword FIXES. Built Dec 29.
+1. FIXES: POSTED Dec 30 (IG 17962997082320175, FB reel 1500632431427769). Used.
 
 ## Ideas (not built yet)
 (none yet)

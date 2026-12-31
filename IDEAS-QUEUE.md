@@ -9,7 +9,9 @@
 ## Ready (built, waiting for a day)
 1. FIXES: POSTED Dec 30 (IG 17962997082320175, FB reel 1500632431427769). Used.
 
-2. 2027 OUTLOOK: built Dec 31, sent for approval (queue/outlook2027.mp4, queue/outlook2027-cover.jpg). Not posted until approved.
+2. 2027 OUTLOOK: built Dec 31, bumped by the thank-you reel at Ishaan's request; use Jan 1 (tease says "Next: secondary suites"); sent for approval (queue/outlook2027.mp4, queue/outlook2027-cover.jpg). Not posted until approved.
+
+3. THANK YOU 2026 (clients + referrals + 2027): built Dec 31 at Ishaan's request for Dec 31 slot (queue/thanks.mp4, queue/thanks-cover.jpg). Awaiting approval. Tease says "Next: the 2027 outlook".
 
 ## Ideas (not built yet)
 (none yet)

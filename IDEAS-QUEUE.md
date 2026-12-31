@@ -11,7 +11,7 @@
 
 2. 2027 OUTLOOK: built Dec 31, bumped by the thank-you reel at Ishaan's request; use Jan 1 (tease says "Next: secondary suites"); sent for approval (queue/outlook2027.mp4, queue/outlook2027-cover.jpg). Not posted until approved.
 
-3. THANK YOU 2026 (clients + referrals + 2027): built Dec 31 at Ishaan's request for Dec 31 slot (queue/thanks.mp4, queue/thanks-cover.jpg). Awaiting approval. Tease says "Next: the 2027 outlook".
+3. THANK YOU 2026 reel (video version; the IMAGE post was posted Dec 31 instead, IG 18664476106054059, FB 117304621337099_1141278058945887; reel still available if wanted) (clients + referrals + 2027): built Dec 31 at Ishaan's request for Dec 31 slot (queue/thanks.mp4, queue/thanks-cover.jpg). Awaiting approval. Tease says "Next: the 2027 outlook".
 
 ## Ideas (not built yet)
 (none yet)

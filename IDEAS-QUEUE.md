@@ -9,6 +9,8 @@
 ## Ready (built, waiting for a day)
 1. FIXES: POSTED Dec 30 (IG 17962997082320175, FB reel 1500632431427769). Used.
 
+2. 2027 OUTLOOK: built Dec 31, sent for approval (queue/outlook2027.mp4, queue/outlook2027-cover.jpg). Not posted until approved.
+
 ## Ideas (not built yet)
 (none yet)
 

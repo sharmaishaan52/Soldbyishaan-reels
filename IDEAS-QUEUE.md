@@ -13,6 +13,8 @@
 
 3. THANK YOU 2026 reel (video version; the IMAGE post was posted Dec 31 instead, IG 18664476106054059, FB 117304621337099_1141278058945887; reel still available if wanted) (clients + referrals + 2027): built Dec 31 at Ishaan's request for Dec 31 slot (queue/thanks.mp4, queue/thanks-cover.jpg). Awaiting approval. Tease says "Next: the 2027 outlook".
 
+4. SUITE (secondary suite: three stamps zoning/permit/code): built Jan 2 (queue/suite.mp4, queue/suite-cover.jpg). Awaiting approval. Tease: "Next: negotiating the price".
+
 ## Ideas (not built yet)
 (none yet)
 
